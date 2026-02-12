@@ -1,0 +1,4 @@
+order_id,customer,amount,status,created_at
+A001,张三,99.50,PAID,2026-01-01
+A002,李四,88.00,PENDING,2026-01-02
+A003,王五,120,CANCELLED,2026-01-03
