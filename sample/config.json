@@ -1,0 +1,10 @@
+{
+  "fields": ["order_id", "customer", "amount", "status", "created_at"],
+  "amount_field": "amount",
+  "status_field": "status",
+  "status_mapping": {
+    "PAID": "已付款",
+    "PENDING": "待付款",
+    "CANCELLED": "已取消"
+  }
+}
